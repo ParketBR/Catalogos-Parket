@@ -1,7 +1,7 @@
 /* ═══════════════════════════════════════════════════════════════
    hub.css — página central de catálogos Parket
    Segue o design system dos catálogos (catalogo.css):
-   preto/branco, acento --madeira, Inter 200–600, raio 0,
+   preto/branco, acento --madeira, Geist 200–600, raio 0,
    eyebrow uppercase com letter-spacing .5em, reveals .fade-up
    ═══════════════════════════════════════════════════════════════ */
 
@@ -18,8 +18,8 @@
   --branco-10: rgba(255, 255, 255, 0.10);
 
   /* Tipografia */
-  --font-display: 'Inter', sans-serif;
-  --font-body: 'Inter', sans-serif;
+  --font-display: 'Geist', sans-serif;
+  --font-body: 'Geist', sans-serif;
 
   --text-display: 72px;
   --text-h1: 56px;
